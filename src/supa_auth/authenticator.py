@@ -58,12 +58,7 @@ async def _verify(token: str, keys: KeyProvider) -> UserClaims:
         raise TokenExpired(str(exc)) from exc
     except jwt.InvalidTokenError as exc:
         raise InvalidToken(str(exc)) from exc
-    return UserClaims(
-        sub=payload["sub"],
-        email=payload.get("email"),
-        role=payload["role"],
-        user_metadata=payload.get("user_metadata", {}),
-    )
+    return UserClaims.from_payload(payload)
 
 
 async def rotate(refresh: str, refresher: Refresher) -> Session:
