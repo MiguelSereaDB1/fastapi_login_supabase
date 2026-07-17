@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+src/supa_auth/__init__.py
+src/supa_auth/config.py
+src/supa_auth/dependencies.py
+src/supa_auth/exceptions.py
+src/supa_auth/jwks.py
+src/supa_auth/router.py
+src/supa_auth/schemas.py
+src/supa_auth/service.py
+src/supa_auth.egg-info/PKG-INFO
+src/supa_auth.egg-info/SOURCES.txt
+src/supa_auth.egg-info/dependency_links.txt
+src/supa_auth.egg-info/requires.txt
+src/supa_auth.egg-info/top_level.txt
+tests/test_current_user.py
+tests/test_endpoints.py

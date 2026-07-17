@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Início{% endblock %}
+{% block body %}
+  <h1>Olá, {{ user.email or user.sub }}</h1>
+  <p class="muted">role: {{ user.role }} · sub: {{ user.sub }}</p>
+  <form method="post" action="/logout">
+    <button type="submit">Sair</button>
+  </form>
+{% endblock %}
